@@ -1,0 +1,10 @@
+{
+  "name": "toolkit",
+  "description": "Review agents, team skills and guardrail hooks shared across repos.",
+  "version": "0.1.0",
+  "author": {
+    "name": "<your-name>"
+  },
+  "license": "MIT",
+  "keywords": ["code-review", "adr", "release", "guardrails"]
+}

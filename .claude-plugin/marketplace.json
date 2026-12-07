@@ -1,0 +1,16 @@
+{
+  "name": "workflow-tools",
+  "description": "Shared Claude Code review agents, team skills and guardrail hooks.",
+  "owner": {
+    "name": "<your-name>"
+  },
+  "plugins": [
+    {
+      "name": "toolkit",
+      "source": "./plugins/toolkit",
+      "description": "Review agents, team skills and guardrail hooks shared across repos.",
+      "category": "development",
+      "tags": ["code-review", "workflow", "guardrails"]
+    }
+  ]
+}
